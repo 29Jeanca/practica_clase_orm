@@ -9,9 +9,15 @@ require("./index") // Llama a todos los modelos para que se creen en la base de 
 app.use(express.json()) // El servidor va a entender JSON
 
 /*
-    Conexión por medio de sequelize, con la base de datos, y luego levanta el servidor
+    Conexión por medio de  sequelize, con la base de datos, y luego levanta el servidor
 */
 
+// Llamamos al archivo de routes dentro de usuario, para obtener
+// las rutasod
+const usuarioRoutes = require("./routes/UsuarioRoutes")
+
+// Usamos el archivo de rutas, para que el servidor acceda a ellas
+app.use("/api/usuarios",usuarioRoutes)
 /*
     alter true permite modificaciones dentro de las tablas por medio de sequelize
     Sin tener que eliminar tablas o la base de datos
