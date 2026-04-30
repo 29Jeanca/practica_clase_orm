@@ -13,7 +13,7 @@ app.use(express.json()) // El servidor va a entender JSON
 */
 
 // Llamamos al archivo de routes dentro de usuario, para obtener
-// las rutasod
+// las rutas
 const usuarioRoutes = require("./routes/UsuarioRoutes")
 
 // Usamos el archivo de rutas, para que el servidor acceda a ellas
