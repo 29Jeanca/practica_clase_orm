@@ -23,15 +23,7 @@ app.use("/api/usuarios",usuarioRoutes)
     Sin tener que eliminar tablas o la base de datos
 */
 
-sequelize.sync({alter:true}).then(()=>{
-    console.log("Base de datos funcando");
 
     app.listen(3000,()=>{
         console.log('servidor corriendo');
-        
-    })
-})
-.catch((error)=>{
-    console.log(error);
-    
 })

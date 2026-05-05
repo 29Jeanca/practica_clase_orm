@@ -37,7 +37,7 @@ const obtenerUsuarios = async (req,res)=>{
 // Eliminar Usuarios
 const eliminarUsuario = async (req,res)=>{
     try {
-        const {id_usuario} = req.params
+const {id_usuario} = req.params
 
         const usuarioEncontrado = await Usuario.findByPk(id_usuario)
 

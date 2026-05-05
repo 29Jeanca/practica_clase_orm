@@ -35,6 +35,10 @@ Usuario.init({
     clave:{
         type:DataTypes.STRING(100),
         allowNull:false
+    },
+    id_rol:{
+        type:DataTypes.INTEGER,
+        allowNull:false,
     }
 },{
     sequelize,
@@ -43,4 +47,5 @@ Usuario.init({
     timestamps:true
 }
 )
+
 module.exports = Usuario
